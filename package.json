@@ -1,0 +1,52 @@
+{
+  "name": "onchain-ai-agent-starter",
+  "version": "1.0.0",
+  "description": "Minimal Onchain AI Agent & EVM MCP Server starter kit with a policy-enforced smart wallet, crypto-agile (post-quantum-ready) verifier, and Model Context Protocol server for EVM chains. Hardhat 3, OpenZeppelin 5, viem.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "hardhat build && tsc --noEmit",
+    "test": "hardhat test",
+    "deploy:local": "hardhat ignition deploy ignition/modules/AgentStarter.ts",
+    "mcp": "tsx mcp/server.ts",
+    "agent": "tsx agent/run.ts",
+    "demo": "tsx agent/demo.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.11",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@types/node": "^22.10.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.25.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "viem": "^2.43.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "ai-agent",
+    "onchain-agent",
+    "agent-wallet",
+    "mcp",
+    "model-context-protocol",
+    "evm",
+    "web3",
+    "solidity",
+    "starter-kit",
+    "hardhat",
+    "openzeppelin",
+    "viem",
+    "post-quantum",
+    "crypto-agility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blockchainappfactory/onchain-ai-agent-starter"
+  },
+  "homepage": "https://www.blockchainappfactory.com",
+  "author": "Blockchain App Factory"
+}
